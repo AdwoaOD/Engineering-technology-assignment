@@ -60,3 +60,10 @@ if (form) {
   });
 }
 
+  
+// shows a red error message under a box
+function showError(input, errorId, text) {
+  document.getElementById(errorId).textContent = text;
+  input.classList.add("invalid");
+}
+
