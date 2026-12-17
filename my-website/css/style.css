@@ -75,3 +75,13 @@ h1, h2 {
   font-size: 1.75rem;
   cursor: pointer;
 }
+
+
+/* ===== Hero (Flexbox) ===== */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
