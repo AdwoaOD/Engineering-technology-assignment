@@ -162,3 +162,10 @@ h1, h2 {
   min-height: 1.2em;
 }
 
+.success {
+  color: #15803d;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+
