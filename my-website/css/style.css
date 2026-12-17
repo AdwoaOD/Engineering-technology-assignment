@@ -32,3 +32,13 @@ main {
 h1, h2 {
   margin-bottom: 1rem;
 }
+
+
+/* ===== Header + nav (Flexbox) ===== */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  background: var(--text);
+}
