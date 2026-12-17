@@ -65,3 +65,13 @@ h1, h2 {
 .nav-links a:hover {
   color: var(--accent);
 }
+
+
+.menu-toggle {
+  display: none; /* hidden on big screens */
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.75rem;
+  cursor: pointer;
+}
