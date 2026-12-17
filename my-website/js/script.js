@@ -67,3 +67,8 @@ function showError(input, errorId, text) {
   input.classList.add("invalid");
 }
 
+// removes the error message
+function clearError(input, errorId) {
+  document.getElementById(errorId).textContent = "";
+  input.classList.remove("invalid");
+}
