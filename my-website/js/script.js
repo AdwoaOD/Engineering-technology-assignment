@@ -33,6 +33,4 @@ if (form) {
       clearError(name, "nameError");
     }
 
-    // Checks email (must look like something@something.something)
-    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
+    
