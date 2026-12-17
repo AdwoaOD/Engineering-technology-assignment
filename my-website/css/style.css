@@ -6,3 +6,12 @@
   --card: #ffffff;
   --border: #e5e0d8;
 }
+
+
+/* ===== Basics ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
