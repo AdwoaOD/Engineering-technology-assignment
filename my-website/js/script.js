@@ -33,4 +33,15 @@ if (form) {
       clearError(name, "nameError");
     }
 
-    
+     // Checks email (must look like something@something.something)
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (email.value.trim() === "") {
+      showError(email, "emailError", "Please enter your email.");
+      isValid = false;
+    } else if (!emailPattern.test(email.value.trim())) {
+      showError(email, "emailError", "Please enter a valid email address.");
+      isValid = false;
+    } else {
+      clearError(email, "emailError");
+    }
+
