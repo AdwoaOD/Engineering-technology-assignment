@@ -5,9 +5,34 @@ const navLinks = document.getElementById("navLinks");
 menuToggle.addEventListener("click", function () {
   navLinks.classList.toggle("open");
 
-  // Tell screen readers whether the menu is open or closed
+  // checks whether the menu is open or closed
   const isOpen = navLinks.classList.contains("open");
   menuToggle.setAttribute("aria-expanded", isOpen);
 });
 
+//  Contact form validation !
+const form = document.getElementById("contactForm");
+
+if (form) {
+  form.addEventListener("submit", function (event) {
+    event.preventDefault(); // stop the page from reloading
+
+    const name = document.getElementById("name");
+    const email = document.getElementById("email");
+    const message = document.getElementById("message");
+    const success = document.getElementById("formSuccess");
+
+    let isValid = true;
+    success.textContent = "";
+
+    // Checks name
+    if (name.value.trim() === "") {
+      showError(name, "nameError", "Please enter your name.");
+      isValid = false;
+    } else {
+      clearError(name, "nameError");
+    }
+
+    // Checks email (must look like something@something.something)
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
