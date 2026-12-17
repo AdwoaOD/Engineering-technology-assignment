@@ -175,3 +175,39 @@ footer {
   border-top: 1px solid var(--border);
   margin-top: 2rem;
 }
+
+
+/* ===== Mobile view ===== */
+@media (max-width: 700px) {
+  .site-header {
+    flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    display: block; /* show the ☰ button */
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  .nav-links {
+    display: none; /* hide links until menu is opened */
+    flex-direction: column;
+    gap: 0.75rem;
+    padding-top: 1rem;
+  }
+
+  .nav-links.open {
+    display: flex; /* JavaScript adds "open" to show them */
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr; /* cards stack */
+  }
+}
