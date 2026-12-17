@@ -45,3 +45,18 @@ if (form) {
       clearError(email, "emailError");
     }
 
+      if (message.value.trim().length < 10) {
+      showError(message, "messageError", "Message must be at least 10 characters.");
+      isValid = false;
+    } else {
+      clearError(message, "messageError");
+    }
+
+    // If everything is fine, show success and clear the form
+    if (isValid) {
+      success.textContent = "Thanks, " + name.value.trim() + "! Your message has been sent.";
+      form.reset();
+    }
+  });
+}
+
