@@ -109,3 +109,19 @@ h1, h2 {
 .btn:hover {
   opacity: 0.85;
 }
+
+
+/* ===== Cards (Grid) ===== */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
