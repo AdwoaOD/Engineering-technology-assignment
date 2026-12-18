@@ -86,4 +86,4 @@ video {
   max-height: 95vh;
   outline: none;
   border-radius: 8px;
-}
+}  
