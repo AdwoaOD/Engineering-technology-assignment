@@ -73,17 +73,15 @@ function clearError(input, errorId) {
   input.classList.remove("invalid");
 }
 
-.video-container {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
+const video = document.getElementById("myVideo");
 
-video {
-  max-width: 95vw;
-  max-height: 95vh;
-  outline: none;
-  border-radius: 8px;
-}  
+document.addEventListener("keydown", (event) => {
+  if (event.code === "Space") {
+    event.preventDefault();
+    if (video.paused) {
+      video.play();
+    } else {
+      video.pause();
+    }
+  }
+});
