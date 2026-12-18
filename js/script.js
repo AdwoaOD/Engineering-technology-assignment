@@ -45,8 +45,8 @@ if (form) {
       clearError(email, "emailError");
     }
 
-      if (message.value.trim().length < 10) {
-      showError(message, "messageError", "Message must be at least 10 characters.");
+      if (message.value.trim().length < 5) {
+      showError(message, "messageError", "Message must be at least 5 characters.");
       isValid = false;
     } else {
       clearError(message, "messageError");
