@@ -72,3 +72,18 @@ function clearError(input, errorId) {
   document.getElementById(errorId).textContent = "";
   input.classList.remove("invalid");
 }
+
+.video-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+video {
+  max-width: 95vw;
+  max-height: 95vh;
+  outline: none;
+  border-radius: 8px;
+}
