@@ -44,6 +44,10 @@ h1, h2 {
   text-decoration: none;
 }
 
+.logo a:hover {
+  color: var(--accent);
+}
+
 .nav-links {
   display: flex;
   gap: 1.5rem;
