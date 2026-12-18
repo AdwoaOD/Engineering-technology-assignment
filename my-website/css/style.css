@@ -214,8 +214,8 @@ footer {
 }
 
 video {
-  max-width: 95vw;
-  max-height: 95vh;
+  max-width: 200vw;
+  max-height: 200vh;
   outline: none;
   border-radius: 8px;
 }
