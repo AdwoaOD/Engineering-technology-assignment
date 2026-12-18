@@ -233,5 +233,10 @@ video {
   max-width: 200vw;
   max-height: 200vh;
   outline: none;
-  border-radius: 8px;
+  border-radius: 10px;
+}
+
+video {
+  display: block;
+  margin: 0 auto;
 }
